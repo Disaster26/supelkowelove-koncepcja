@@ -331,3 +331,66 @@ p{margin:0 0 1em}
 .wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+/* konfigurator ochraniacza */
+.do-konf{display:block;margin:0 0 20px;padding:14px 16px;border-radius:14px;background:var(--tlo2);text-decoration:none;border-left:4px solid var(--roz)}
+.do-konf b{display:block;color:var(--ink);font-weight:600}
+.do-konf span{font-size:14.5px;color:var(--mut)}
+.do-konf:hover b{color:var(--roz)}
+.konf{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding:14px 0 50px}
+.konf>*{min-width:0}
+.konf-lewa{position:sticky;top:64px;z-index:5;background:#fff;margin:0 -20px;padding:8px 20px 10px;border-bottom:1px solid var(--linia)}
+.konf-podglad{position:relative;border-radius:var(--r);background:radial-gradient(120% 90% at 50% 40%,#fff 0,#F2F3F5 100%);overflow:hidden}
+.kp-warstwy{position:relative;aspect-ratio:1260/504}
+.kp-warstwy img{position:absolute;inset:0;width:100%;height:100%}
+.kp-et{position:absolute;left:10px;bottom:8px;font-size:12.5px;color:var(--mut);background:rgba(255,255,255,.85);padding:2px 9px;border-radius:999px}
+.konf-pasma,.konf-uwaga{display:none}
+.konf-prawa .ind{font-size:14px;color:var(--mut)}
+.konf-prawa h1{font-size:clamp(27px,3vw,38px);margin:6px 0 8px;letter-spacing:-.01em}
+.konf-prawa .cena b{font-size:30px;font-weight:600;color:var(--ink)}
+.konf-lead{color:var(--mut);font-size:16px;margin:6px 0 20px}
+.kn{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--graf);color:#fff;font-size:13px;font-weight:600;margin-right:6px;vertical-align:1px}
+.lnk{background:none;border:0;padding:0;color:var(--roz);font-size:14.5px;text-decoration:underline;text-underline-offset:3px}
+.konf-zak{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.konf-zak:has(button:nth-child(4)){grid-template-columns:repeat(4,1fr)}
+.konf-zak button{display:flex;align-items:center;gap:8px;min-height:54px;padding:6px 8px;border:1.5px solid var(--linia);border-radius:12px;background:#fff;text-align:left;color:var(--txt);min-width:0}
+.konf-zak button img{width:30px;height:30px;flex:none;border-radius:50%}
+.konf-zak button span{font-size:13px;font-weight:600;color:var(--ink);line-height:1.2;min-width:0}
+.konf-zak button small{display:block;font-weight:400;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.konf-zak button.akt{border-color:var(--roz);box-shadow:inset 0 0 0 1px var(--roz)}
+.konf-sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px 4px}
+.konf-sw button{border:0;background:none;padding:4px 0;display:grid;justify-items:center;gap:3px;color:var(--txt);border-radius:12px}
+.konf-sw button img{width:46px;height:46px;border-radius:50%;outline:2px solid transparent;outline-offset:2px;transition:transform .15s}
+.konf-sw button span{font-size:11.5px;line-height:1.2;text-align:center;color:var(--mut)}
+.konf-sw button:hover img{transform:scale(1.06)}
+.konf-sw button.akt img{outline-color:var(--roz)}
+.konf-sw button.akt span{color:var(--ink);font-weight:600}
+.konf-zest{margin-top:14px;font-size:14px;color:var(--mut)}
+.konf-zest>div{display:flex;gap:8px;overflow-x:auto;padding:6px 0 4px;scrollbar-width:none}
+.konf-zest button{flex:none;display:flex;align-items:center;gap:8px;height:40px;padding:0 12px 0 6px;border:1.5px solid var(--linia);border-radius:999px;background:#fff;font-size:14px;color:var(--txt)}
+.konf-zest .zk{display:flex}
+.konf-zest .zk img{width:22px;height:22px;border-radius:50%;margin-right:-6px;box-shadow:0 0 0 2px #fff}
+.konf-zest .zk img:last-child{margin-right:0}
+.konf-zest button:hover{border-color:var(--graf)}
+.konf-jak{display:grid;gap:22px}
+.konf-jak ul{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.konf-jak li{display:grid;grid-template-columns:34px 1fr;gap:12px}
+.konf-jak .n{font-size:22px;font-weight:300;color:var(--ink);border-bottom:2px solid var(--roz);text-align:center;line-height:1.4;height:34px}
+.konf-jak b{color:var(--ink);font-weight:600}
+@media(min-width:760px){.konf-jak{grid-template-columns:1fr 1.4fr;align-items:start}}
+@media(min-width:960px){
+  .konf{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start;padding-top:20px}
+  .konf-lewa{top:96px;margin:0;padding:0;border:0}
+  .konf-podglad{aspect-ratio:1/0.82;display:grid;place-items:center}
+  .kp-warstwy{width:100%}
+  .kp-et{left:16px;bottom:14px;font-size:14px}
+  .konf-pasma{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:16px 0 8px;font-size:15px;counter-reset:p}
+  .konf-pasma li{display:flex;align-items:center;gap:8px;counter-increment:p}
+  .konf-pasma li::before{content:"Pasmo " counter(p) ":";color:var(--mut)}
+  .konf-pasma i{order:2;width:20px;height:20px;border-radius:50%;background-size:cover}
+  .konf-uwaga{display:block;font-size:13.5px;color:var(--mut);max-width:560px}
+  .konf-sw{grid-template-columns:repeat(6,1fr)}
+}
+@media(min-width:1200px){.konf-sw{grid-template-columns:repeat(8,1fr)}}
+.kp-et b{color:var(--roz);font-weight:600}
+@media(min-width:960px){.konf-zest>div{flex-wrap:wrap}}
