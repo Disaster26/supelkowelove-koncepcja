@@ -41,7 +41,7 @@
   function wstepnie(){
     var klucz=st.s+'-'+st.akt;if(wczytane[klucz])return;wczytane[klucz]=1;
     var f=function(){K.kolory.forEach(function(k){var i=new Image();i.src=plik(st.s,st.akt,k.k)})};
-    (window.requestIdleCallback||setTimeout)(f,400);
+    setTimeout(f,400);
   }
   zak.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;st.akt=+b.dataset.p;rysuj()});
   $$('#kSw button').forEach(function(b){b.addEventListener('click',function(){
